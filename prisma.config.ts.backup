@@ -1,0 +1,16 @@
+import { defineConfig } from '@prisma/client';
+import "dotenv/config";
+
+export default defineConfig({
+  // ✅ सही syntax
+  datasources: {
+    db: {
+      url: process.env.DATABASE_URL,
+    },
+  },
+  
+  // Optional: Client settings
+  client: {
+    log: ['error', 'warn'],
+  },
+});
